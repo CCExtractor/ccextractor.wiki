@@ -139,8 +139,33 @@ In order to compile it you'll need to configure it using autoconf. The only diff
 
 Once set up you can run the GUI interface from the terminal `./ccextractorGUI`
 
+***
 
+# Windows
 
+### Installation 
+
+Open the windows/ccextractor.sln file with Visual Studio (2015 at least), and build it.
+
+Configurations options are: `(Debug|Release)-Full` 
+
+Configurations options include dependent libraries which are used for OCR.
+
+### Gui
+
+***
+
+# Building Installation Packages
+
+# Arch
+
+Go to the package_creators folder using `cd` and run the `./arch.sh`
+
+***
+
+# Redhat Package Manager (rpm) based Linux Distributions
+
+Go to the package_creators folder using `cd` and run the `./rpm.sh`
 
 
 
