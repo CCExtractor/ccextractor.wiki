@@ -8,5 +8,5 @@ Welcome to the ccextractor wiki!
 * [Arch Linux](https://github.com/CCExtractor/ccextractor/wiki/Installation#arch-linux)
 * [Redhat](https://github.com/CCExtractor/ccextractor/wiki/Installation#redhat-package-manager-rpm-based-linux-distributions)
 
-*Note:* Each Installation guide has also instructions for installing a GUI interface too.
+**Note:** Each Installation guide has also instructions for installing a GUI interface too.
 
