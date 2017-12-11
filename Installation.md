@@ -151,8 +151,6 @@ Configurations options are: `(Debug|Release)-Full`
 
 Configurations options include dependent libraries which are used for OCR.
 
-### Gui
-
 ***
 
 # Building Installation Packages
