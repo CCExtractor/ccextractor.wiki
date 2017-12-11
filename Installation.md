@@ -84,6 +84,68 @@ In order to compile it you'll need to configure it using autoconf. The only diff
 
 Once set up you can run the GUI interface from the terminal `./ccextractorGUI`
 
+***
+
+# Mac
+
+###  Installation
+
+In Order to install CCExtractor on your MacOS device you need to have the following libraries installed: `pkg-config, autoconf,automake, libtool, tesseract, leptonica`
+
+You can install them using homebrew or paste this in your terminal
+
+```
+brew install pkg-config
+brew install autoconf automake libtool
+brew install tesseract
+brew install leptonica 
+```
+
+To verify that leptonica and tesseract are succesfully installed run pkg-config to check for errors. You can test by using this command:
+
+```
+pkg-config --exists --print-errors tesseract
+pkg-config --exists --print-errors lept
+```
+
+### Setup
+
+There are 3 ways to set up ccextractor depending on your choice.
+
+1. First and easiest way is to go in the linux folder and use the build script. 
+`cd mac && ./build.command`
+
+2. Standard linux compilation through Autoconf scripts.
+
+`./autogen.sh && ./configure && make`
+
+3. Using Cmake.
+`mkdir build && cd build; cmake ../src/ && make`
+
+After Installation you can now use CCExtractor. To use it call CCExtractor from the terminal by doing `./ccextractor <file>`
+
+### GUI:
+
+To use CCExtractor with a gui you will additionally need to install GLEW and GLFW. You can do that by installing it via homebrew using:
+
+```
+brew install glfw
+brew install glew
+```
+
+In order to compile it you'll need to configure it using autoconf. The only difference passing the `-with-gui` option to `./configure`.
+
+`./autogen.sh && ./configure --with-gui && make`
+
+Once set up you can run the GUI interface from the terminal `./ccextractorGUI`
+
+
+
+
+
+
+
+
 
 
 
