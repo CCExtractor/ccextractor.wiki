@@ -155,7 +155,7 @@ Configurations options include dependent libraries which are used for OCR.
 
 # Building Installation Packages
 
-# Arch
+# Arch Linux
 
 Go to the package_creators folder using `cd` and run the `./arch.sh`
 
