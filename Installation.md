@@ -35,11 +35,59 @@ After Installation you can now use CCExtractor. To use it call CCExtractor from 
 
 To use CCExtractor with a gui you will additionally need to install [GLEW](http://glew.sourceforge.net/build.html) and [GLFW](http://www.glfw.org/docs/latest/compile.html) 
 
+In order to compile it you'll need to configure it using autoconf. The only difference passing the `-with-gui` option to 
+
+`./configure`.
+
+`./autogen.sh && ./configure --with-gui && make`
+
+Once set up you can run the GUI interface from the terminal `./ccextractorGUI`
+
+
+***
+
+# Fedora
+
+###  Installation
+
+In Order to install CCExtractor you need to have the following libraries installed: `gcc,tesseract-devel` Don't worry tesseract-devel comes default with leptonica
+
+You can install them using yum or paste this in your terminal
+```
+sudo yum install -y gcc
+sudo yum install -y tesseract-devel
+```
+### Setup
+
+There are 3 ways to set up ccextractor depending on your choice.
+
+1. First and easiest way is to go in the linux folder and use the build script. 
+`cd linux && ./build`
+
+2. Standard linux compilation through Autoconf scripts.
+You'll need to have autoconf and automake installed using yum to generate configuration script.
+
+`./autogen.sh && ./configure && make`
+
+3. Using Cmake.
+`mkdir build && cd build; cmake ../src/ && make`
+
+After Installation you can now use CCExtractor. To use it call CCExtractor from the terminal by doing `./ccextractor <file>`
+
+### GUI:
+
+To use CCExtractor with a gui you will additionally need to install [GLEW](http://glew.sourceforge.net/build.html) and [GLFW](http://www.glfw.org/docs/latest/compile.html) 
+
 In order to compile it you'll need to configure it using autoconf. The only difference passing the `-with-gui` option to `./configure`.
 
 `./autogen.sh && ./configure --with-gui && make`
 
 Once set up you can run the GUI interface from the terminal `./ccextractorGUI`
+
+
+
+
+
 
 
 
