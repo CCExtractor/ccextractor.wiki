@@ -29,6 +29,19 @@ You'll need to have autoconf installed using apt-get.
 3. Using Cmake.
 `mkdir build && cd build; cmake ../src/ && make`
 
+After Installation you can now use CCExtractor. To use it call CCExtractor from the terminal by doing `./ccextractor <file>`
+
+### GUI:
+
+To use CCExtractor with a gui you will additionally need to install [GLEW](http://glew.sourceforge.net/build.html) and [GLFW](http://www.glfw.org/docs/latest/compile.html) 
+
+In order to compile it you'll need to configure it using autoconf. The only difference passing the `-with-gui` option to `./configure`.
+
+`./autogen.sh && ./configure --with-gui && make`
+
+Once set up you can run the GUI interface from the terminal `./ccextractorGUI`
+
+
 
 
 
