@@ -112,7 +112,7 @@ pkg-config --exists --print-errors lept
 
 There are 3 ways to set up ccextractor depending on your choice.
 
-1. First and easiest way is to go in the linux folder and use the build script. 
+1. First and easiest way is to go in the mac folder and use the build script. 
 `cd mac && ./build.command`
 
 2. Standard linux compilation through Autoconf scripts.
