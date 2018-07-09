@@ -4,4 +4,18 @@ It contains all related unctions to implement the command parsed from packet cal
 
 Following diagram takes a hierarchal approach explaining components of decoder,
 
+![Hierarchical Structure ](https://github.com/thetransformerr/nodegsoc2017/raw/master/form.png)
+
+This Diagram shows the abstraction used by ccextractor to output caption present in stream in form of windows to given output form like srt,
+
+  ![Abstraction](https://github.com/thetransformerr/nodegsoc2017/raw/master/Untitled.png)
+
+Following are the utility functions that help in tasks like copy to window, clear window.
+
+
+***
+## Development in progress , please contribute or comment your valuable suggestions.
+
+ 
+
     
