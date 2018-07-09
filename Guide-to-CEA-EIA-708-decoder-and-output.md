@@ -12,9 +12,9 @@ So CEA-708 library functions have three important parts and rest code base is sh
 * [Output (Not ready yet)]()
 
 Other documentation:
-* [Important Terms and structures(Not ready yet)()
+* [Important Terms and structures(Not ready yet)]()
 * [Older Documentation 708](https://www.ccextractor.org/public:gsoc:olegkisselef_cea_708)
-* [Common Decoder(Not ready yet)()
-* [Common Encoder(Not ready yet)()
-* [Timing functions(Not ready yet)()
+* [Common Decoder(Not ready yet)]()
+* [Common Encoder(Not ready yet)]()
+* [Timing functions(Not ready yet)]()
  
