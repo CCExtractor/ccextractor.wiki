@@ -17,4 +17,9 @@ Other documentation:
 * [Common Decoder(Not ready yet)]()
 * [Common Encoder(Not ready yet)]()
 * [Timing functions(Not ready yet)]()
+
+***
  
+## Development in progress , please contribute or comment your valuable suggestions.
+
+***
