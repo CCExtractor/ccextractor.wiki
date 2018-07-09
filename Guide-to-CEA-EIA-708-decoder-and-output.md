@@ -7,14 +7,14 @@ As a open source community, we welcome every contribution open-heartedly and in 
 
 So CEA-708 library functions have three important parts and rest code base is shared with CEA-608, removing redundancy and integrating both functions efficiently.
 
-* [Decoder]
-* [Encoder]
-* [Output]
+* [Decoder]()
+* [Encoder (Not ready yet)]()
+* [Output (Not ready yet)]()
 
 Other documentation:
-* [Important Terms and structures]
+* [Important Terms and structures(Not ready yet)()
 * [Older Documentation 708](https://www.ccextractor.org/public:gsoc:olegkisselef_cea_708)
-* [Common Decoder]
-* [Common Encoder]
-* [Timing functions]
+* [Common Decoder(Not ready yet)()
+* [Common Encoder(Not ready yet)()
+* [Timing functions(Not ready yet)()
  
