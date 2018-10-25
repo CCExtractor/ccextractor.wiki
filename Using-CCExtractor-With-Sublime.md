@@ -13,21 +13,21 @@ For every platform is different but usually it's just following the instructions
 
 For Mac that is moving sublime to the Applications folder
 
-![download](img/download.png)
+![download](https://raw.githubusercontent.com/MatejMecka/CCExtractor-Sublime-Tutorial/master/img/download.png)
 
 
 Once it's done installing and when you open a new window it'll look something like this:
 
-![new_window](img/new_window.png)
+![new_window](https://raw.githubusercontent.com/MatejMecka/CCExtractor-Sublime-Tutorial/master/img/new_window.png)
 
 To use CCExtractor with sublime Clone the folder using git by using `git clone https://github.com/ccextractor/ccextractor` or downloading it from GitHub and unzip it
 
-![github_download](img/github_download.png)
+![github_download](https://raw.githubusercontent.com/MatejMecka/CCExtractor-Sublime-Tutorial/master/img/github_download.png)
 
 Once you have the repository move it into the sublime window and you'll have something that looks like this:
 
 
-![ccextractor_sublime_window](img/ccextractor_sublime_window.png)
+![ccextractor_sublime_window](https://raw.githubusercontent.com/MatejMecka/CCExtractor-Sublime-Tutorial/master/img/ccextractor_sublime_window.png)
 
 To edit a file feel free to select any and do modifications on it.
 
@@ -46,10 +46,10 @@ And copy paste this into the new file:
 
 If you have issues with the work path change the `working_dir` to the Path where CCExtractor is. Sometimes Sublime is dumb to figure out where it has to run stuff.
 
-![build_finished](img/build_finished.png)
+![build_finished](https://raw.githubusercontent.com/MatejMecka/CCExtractor-Sublime-Tutorial/master/img/build_finished.png)
 
 Then with the shortcut `CTRL - B` or `CMD - B` you can build CCExtractor from your sublime editor!
 
 Best of all When you open a file Sublime recognizes that it's a C file and will color the code for you and offer autocompletition from all the files too
 
-![autocompletition](img/sublime_autocompletion.png)
+![autocompletition](https://raw.githubusercontent.com/MatejMecka/CCExtractor-Sublime-Tutorial/master/img/sublime_autocompletion.png)
