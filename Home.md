@@ -12,3 +12,7 @@ To get started select your platform and follow the instructions.
 
 **Note:** Each Installation guide has also instructions for installing a GUI interface too.
 
+# Popular IDE's
+Here you will find Setup Instructions from some of the most known and most used IDE's and how to setup CCExtractor with them:
+
+  * [Sublime](https://github.com/CCExtractor/ccextractor/wiki/Using-CCExtractor-With-Sublime)
