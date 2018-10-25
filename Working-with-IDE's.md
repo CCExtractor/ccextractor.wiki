@@ -1,1 +1,1 @@
-todo
+[Using CCExtractor With Sublime](https://github.com/CCExtractor/ccextractor/wiki/Using-CCExtractor-With-Sublime)
