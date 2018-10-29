@@ -4,7 +4,7 @@ Go to: https://github.com/CCExtractor/ccextractor
 
 You will see this page. Press the green “Clone or download” button, and click Open in Desktop. It will take you to Github Desktop, then press clone.
 
-![alt text](https://github.com/CCExtractor/ccextractor/tree/master/troubleshooting/images/build-img1)
+![alt text](https://github.com/CCExtractor/ccextractor/troubleshooting/images/build-img1.png)
 
 Open up your Visual Studio version. Go to the top right and click File -> Open -> Open Project/Solution. Browse to Github -> CCExtractor -> Windows, and select ccextractor.sln, then hit open.
 
