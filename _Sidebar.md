@@ -2,7 +2,7 @@
  
 [Installation](https://github.com/CCExtractor/ccextractor/wiki/Installation)
 
-[Working With IDES](https://github.com/CCExtractor/ccextractor/wiki/Working-with-IDE's)
+[Working With IDEs](https://github.com/CCExtractor/ccextractor/wiki/Working-with-IDE's)
  * [Sublime](https://github.com/CCExtractor/ccextractor/wiki/Using-CCExtractor-With-Sublime)
  * [Visual Studio](https://github.com/CCExtractor/ccextractor/wiki/Building-CCExtractor-with-Visual-Studio)
 
