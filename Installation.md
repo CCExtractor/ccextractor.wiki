@@ -145,7 +145,52 @@ Once set up you can run the GUI interface from the terminal `./ccextractorGUI`
 
 ### Installation 
 
-Open the windows/ccextractor.sln file with Visual Studio (2015 at least), and build it.
+### Step 1: Clone and setup solution
+
+#### Option 1: Download via Visual Studio (Github extension for VS required)
+
+This method takes advantage of GitHub extension for Visual Studio, so you can work on the ccextractor repo from within Visual Studio.
+
+![Click "Download for Visual Studio"](https://i.imgur.com/eyvMyGP.png)
+
+Click "Download for Visual Studio". Confirm the browser prompt (if any). Visual Studio will load; now click Clone.
+
+![](https://i.imgur.com/8ZAjroL.png)
+
+Click on "Solutions and Folders", then "ccextractor.sln".
+
+![Solutions and Folders >> ccextractor.sln](https://i.imgur.com/sYip6Ys.png)
+
+#### Option 2: Download ZIP
+
+If you don't want to download via VS, you can click "Download ZIP" on ccextractor's GitHub page.
+After extracting the downloaded ZIP, open `windows/` directory to locate `ccextractor.vcxproj`,  `ccextractorGUI.vcxproj` (blue arrows) and `ccextractor.sln` (red arrow).
+
+![Project Files](https://github.com/CCExtractor/ccextractor/blob/master/docs/img/projectFiles.png)
+
+### Step 2. Re-target and Build
+
+By default, the projects are targeted at VS 2015 on WinXP. You will need to re-target the projects; otherwise you'll get an error.
+
+In Solution Explorer, right-click >> Properties for the two projects. Update the VS version and Windows SDK version to parameters which match your installation.
+
+![Properties, that you have to change](https://github.com/CCExtractor/ccextractor/blob/master/docs/img/Properties.png)
+
+CCextractor should be built with configuration options `Debug-Full` or `Release-Full`, as shown below.
+
+**Note: After this step, you may need to repeat the previous step of re-targeting the projects.**
+
+![config options](https://i.imgur.com/TALh3ZV.png)
+
+Right click and select `build` to compile the project and generate the executables.
+
+![Building button](https://github.com/CCExtractor/ccextractor/blob/master/docs/img/Building.png)
+
+Find the executable file in `Debug` or `Release` folder, based on selected configuration.
+
+![Path to Binaries](https://github.com/CCExtractor/ccextractor/blob/master/docs/img/Binaries.png)
+
+Notes:
 
 Configurations options are: `(Debug|Release)-Full` 
 
