@@ -186,7 +186,7 @@ Right click and select `build` to compile the project and generate the executabl
 
 ![Building button](https://github.com/CCExtractor/ccextractor/blob/master/docs/img/Building.png)
 
-Find the executable file in `Debug` or `Release` folder, based on selected configuration.
+Find the executable file in `Debug-Full` or `Release-Full` folder, based on selected configuration.
 
 ![Path to Binaries](https://github.com/CCExtractor/ccextractor/blob/master/docs/img/Binaries.png)
 
