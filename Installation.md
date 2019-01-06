@@ -1,15 +1,15 @@
-# Linux
+# Ubuntu/Debian Linux
 
-###  Installation
+###  Installation (Ubuntu 18.04)
 
-In Order to install CCExtractor you need to have the following libraries installed: `gcc,tesseract-ocr,tesseract-orc-dev,libleptonica-dev,libcurl4-gnutils-dev`
+In Order to install CCExtractor you need to have the following libraries installed: `gcc,tesseract-ocr,tesseract-dev (previously tesseract-ocr-dev),libleptonica-dev,libcurl4-gnutils-dev`
 
 You can install them using apt-get or paste this in your terminal
 ```
 sudo apt-get install -y gcc
 sudo apt-get install -y libcurl4-gnutls-dev
 sudo apt-get install -y tesseract-ocr
-sudo apt-get install -y tesseract-ocr-dev
+sudo apt-get install -y tesseract-dev
 sudo apt-get install -y libleptonica-dev
 ```
 
