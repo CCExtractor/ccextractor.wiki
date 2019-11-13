@@ -9,7 +9,7 @@ You can install them using apt-get or paste this in your terminal
 sudo apt-get install -y gcc
 sudo apt-get install -y libcurl4-gnutls-dev
 sudo apt-get install -y tesseract-ocr
-sudo apt-get install -y tesseract-dev
+sudo apt-get install -y libtesseract-dev
 sudo apt-get install -y libleptonica-dev
 ```
 
