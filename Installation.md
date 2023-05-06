@@ -11,6 +11,7 @@ sudo apt-get install -y libcurl4-gnutls-dev
 sudo apt-get install -y tesseract-ocr
 sudo apt-get install -y libtesseract-dev
 sudo apt-get install -y libleptonica-dev
+sudo apt-get install -y libgpac-dev
 ```
 
 **Note:** On Ubuntu Version 14.04 (Trusty) and earlier, you should build leptonica and tesseract from source 
@@ -50,12 +51,15 @@ Once set up you can run the GUI interface from the terminal `./ccextractorGUI`
 
 ###  Installation
 
-In Order to install CCExtractor you need to have the following libraries installed: `gcc,tesseract-devel` Don't worry tesseract-devel comes default with leptonica
+In Order to install CCExtractor you need to have the following libraries installed: `gcc, tesseract-devel, gpac` Don't worry tesseract-devel comes default with leptonica
+
+For gpac-devel you will need [rpm-fusion free](https://rpmfusion.org/Configuration) repository
 
 You can install them using yum or paste this in your terminal
 ```
 sudo yum install -y gcc
 sudo yum install -y tesseract-devel
+sudo yum install -y gpac-devel
 ```
 ### Setup
 
@@ -90,7 +94,7 @@ Once set up you can run the GUI interface from the terminal `./ccextractorGUI`
 
 ###  Installation
 
-In Order to install CCExtractor on your MacOS device you need to have the following libraries installed: `pkg-config, autoconf,automake, libtool, tesseract, leptonica`
+In Order to install CCExtractor on your MacOS device you need to have the following libraries installed: `pkg-config, autoconf,automake, libtool, tesseract, leptonica, gpac`
 
 You can install them using homebrew or paste this in your terminal
 
@@ -99,6 +103,7 @@ brew install pkg-config
 brew install autoconf automake libtool
 brew install tesseract
 brew install leptonica 
+brew install gpac 
 ```
 
 To verify that leptonica and tesseract are succesfully installed run pkg-config to check for errors. You can test by using this command:
@@ -115,7 +120,7 @@ There are 3 ways to set up ccextractor depending on your choice.
 1. First and easiest way is to go in the mac folder and use the build script. 
 `cd mac && ./build.command`
 
-2. Standard linux compilation through Autoconf scripts.
+2. Standard mac compilation through Autoconf scripts.
 
 `./autogen.sh && ./configure && make`
 
