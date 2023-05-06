@@ -5,13 +5,13 @@
 In order to install CCExtractor you need to have the following libraries installed: `gcc tesseract-ocr libtesseract-dev libleptonica-dev libcurl4-gnutls-dev libgpac-dev`
 
 You can install them using apt-get or paste this in your terminal
-```
+```bash
 sudo apt-get install -y gcc
 sudo apt-get install -y libcurl4-gnutls-dev
 sudo apt-get install -y tesseract-ocr
 sudo apt-get install -y libtesseract-dev
 sudo apt-get install -y libleptonica-dev
-sudo apt-get install -y libgpac-dev
+sudo apt-get install -y libgpac-dev # required for ccextractor after May 2023
 ```
 
 **Note:** On Ubuntu Version 14.04 (Trusty) and earlier, you should build leptonica and tesseract from source 
@@ -56,10 +56,10 @@ In Order to install CCExtractor you need to have the following libraries install
 For gpac-devel you will need [rpm-fusion free](https://rpmfusion.org/Configuration) repository
 
 You can install them using yum or paste this in your terminal
-```
+```bash
 sudo yum install -y gcc
 sudo yum install -y tesseract-devel
-sudo yum install -y gpac-devel
+sudo yum install -y gpac-devel # required for ccextractor after May 2023
 ```
 ### Setup
 
@@ -98,12 +98,12 @@ In Order to install CCExtractor on your MacOS device you need to have the follow
 
 You can install them using homebrew or paste this in your terminal
 
-```
+```bash
 brew install pkg-config
 brew install autoconf automake libtool
 brew install tesseract
 brew install leptonica 
-brew install gpac 
+brew install gpac # required for ccextractor after May 2023
 ```
 
 To verify that leptonica and tesseract are succesfully installed run pkg-config to check for errors. You can test by using this command:
